@@ -1,0 +1,20 @@
+.znms-wrap .znms-sandbox {
+	margin: 0.5em 0 1em;
+}
+
+.znms-wrap .znms-sandbox code {
+	background: #fff8e5;
+	padding: 0.35em 0.6em;
+}
+
+.znms-wrap .znms-pre {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	padding: 1em;
+	max-height: 320px;
+	overflow: auto;
+}
+
+.znms-form .form-table th {
+	width: 240px;
+}
